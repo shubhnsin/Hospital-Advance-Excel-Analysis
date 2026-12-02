@@ -72,7 +72,7 @@ This project is an interactive Excel dashboard designed to analyze hospital emer
 
 ## 👤 Author
 
-**Tarun Singh**
+**Shubham Sngh**
 Aspiring Data Analyst
 
 ---
